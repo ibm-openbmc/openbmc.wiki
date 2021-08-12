@@ -1,3 +1,19 @@
+General Information about pull requests:
+https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests
+
+Overview of the process: 
+Pull Requests are used for the OpenBMC Downstream process in the github.com/ibm-openbmc organization.
+
+To merge code into the IBM eBMC downstream code base, here are the key parts of the process:
+Submit a Pull Request to the appropriate repository(ies) for the function you want merged.
+Monitor the Jenkins CI results in the PR.  If failures are detected, make appropriate fixes to correct.
+Assign developers that you would like to see review the code in the Pull Request
+Feedback review comments and followup changes are documented in the PR.
+Assuming Code Reviews complete and CI passes, IBM OpenBMC Builder will merge
+
+
+Detailed steps / example: 
+
 1. Create a clone of repository if you have not already done so. 
    * git clone  git@github.com:ibm-openbmc/openbmc.git
    * Instructions below assume remote to this clone is "origin"
