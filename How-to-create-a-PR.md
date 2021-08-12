@@ -15,10 +15,11 @@
  
 5. Make changes in local repository 
 
-6. Push changes to remote fork 
+6. Push changes to remote fork. Assumption: before pushing the local branch. branch has been refresh against the remote branch 
    * git push create-pr 1020
 
-7. In browser got to github.com/ibm-openbmc/openbmc or your fork location and select button to create pull request (PR)
+7. In browser go to either github.com/ibm-openbmc/openbmc or your fork location and select button to create pull request (PR) 
+   follow instructions for creating a PR across forks and branches. Target the base 1020 branch (not master)
 
 8. Add appropriate reviewers
 
