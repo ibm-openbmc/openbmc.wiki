@@ -23,4 +23,4 @@
 
 8. Add appropriate reviewers
 
-9. Once approved the maintainer of repo will merge the PR
+9. Once approved the integration manager in collusion with maintainer of repo will merge the PR
