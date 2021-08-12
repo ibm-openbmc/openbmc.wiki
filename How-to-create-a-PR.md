@@ -10,8 +10,8 @@
 
 4. Check out or refresh 1020 branch in local repository 
    * to checkout first time: git checkout origin/1020 -b 1020 
-   * or to refresh assume in 1020 branch bu git checkout 1020 
-   * git pull origin 1020 
+   * or to refresh assuming your in 1020 branch by doing git checkout 1020 
+   * git pull origin 1020 ( there are other methods to refresh search internet) 
  
 5. Make changes in local repository 
 
