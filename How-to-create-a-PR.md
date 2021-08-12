@@ -1,4 +1,4 @@
-General Information about pull requests:
+### General Information about pull requests:
 https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests
 
 ###  Overview of the process: 
@@ -12,7 +12,7 @@ To merge code into the IBM eBMC downstream code base, here are the key parts of 
 * Assuming Code Reviews complete and CI passes, IBM OpenBMC Builder will merge
 
 
-Detailed steps / example: 
+### Detailed steps / example: 
 
 1. Create a clone of repository if you have not already done so. 
    * git clone  git@github.com:ibm-openbmc/openbmc.git
