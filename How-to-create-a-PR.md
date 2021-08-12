@@ -6,7 +6,7 @@
    * Fork button is in upper right of browser
 
 3. Add fork to remote in repository
-   * git remote add create-pr git@github.com:<fork-name-location>/bmcweb.git
+   * git remote add create-pr git@github.com:<fork-name-location>/openbmc.git
 
 4. Check out or refresh 1020 branch in local repository 
    * to checkout first time: git checkout origin/1020 -b 1020 
