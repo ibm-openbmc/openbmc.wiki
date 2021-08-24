@@ -34,6 +34,7 @@ To merge code into the IBM eBMC downstream code base, here are the key parts of 
    * make code changes. 
 
 6. Push changes to remote fork. Assumption: before pushing the local branch. branch has been refresh against the remote branch 
+   * refresh: https://www.atlassian.com/git/tutorials/syncing/git-pull
    * git push create-pr <foo bar>
 
 7. In browser go to either github.com/ibm-openbmc/bmcweb or your fork location and select button to create pull request (PR) 
