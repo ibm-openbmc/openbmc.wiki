@@ -15,14 +15,14 @@ To merge code into the IBM eBMC downstream code base, here are the key parts of 
 ### Detailed steps / example: 
 
 1. Create a clone of repository if you have not already done so. 
-   * git clone  git@github.com:ibm-openbmc/openbmc.git
+   * git clone  git@github.com:ibm-openbmc/bmcweb.git
    * Instructions below assume remote to this clone is "origin"
 
 2. Create a fork of the repository
    * Fork button is in upper right of browser
 
 3. Add fork to remote in repository
-   * git remote add create-pr git@github.com:<fork-name-location>/openbmc.git
+   * git remote add create-pr git@github.com:<fork-name-location>/bmcweb.git
 
 4. Check out or refresh 1020 branch in local repository 
    * to checkout first time: git checkout origin/1020 -b 1020 
@@ -34,9 +34,9 @@ To merge code into the IBM eBMC downstream code base, here are the key parts of 
 6. Push changes to remote fork. Assumption: before pushing the local branch. branch has been refresh against the remote branch 
    * git push create-pr 1020
 
-7. In browser go to either github.com/ibm-openbmc/openbmc or your fork location and select button to create pull request (PR) 
+7. In browser go to either github.com/ibm-openbmc/bmcweb or your fork location and select button to create pull request (PR) 
    follow instructions for creating a PR across forks and branches. Target the base 1020 branch (not master)
 
 8. Add appropriate reviewers
 
-9. Once approved the integration manager in collusion with maintainer of repo will merge the PR
+9. Once approved the integration manager in collusion with maintainer of repo will merge the PR. The SRCREV bump in ibm-openbmc/openbmc repositoy recipe will be done by the integration manager. 
