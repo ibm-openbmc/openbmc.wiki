@@ -10,7 +10,7 @@ To merge code into the IBM eBMC downstream code base, here are the key parts of 
 * Assign developers that you would like to see review the code in the Pull Request
 * Feedback review comments and followup changes are documented in the PR.
 * Assuming Code Reviews complete and CI passes, IBM OpenBMC Builder (integration manager) will merge
-* Integration manager will do SRCREV recipe bumps for the given repository changed by the PR. 
+* Integration manager will do the SRCREV recipe bumps for the given repository changed by the PR. 
 
 ### Detailed steps / example: 
 
