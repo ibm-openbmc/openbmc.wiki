@@ -39,4 +39,4 @@ To merge code into the IBM eBMC downstream code base, here are the key parts of 
 
 8. Add appropriate reviewers
 
-9. Once approved the integration manager in collusion with maintainer of repo will merge the PR. The SRCREV bump in ibm-openbmc/openbmc repositoy recipe will be done by the integration manager. 
+9. Once approved the integration manager in collusion with maintainer of repo will merge the PR. The SRCREV bump in ibm-openbmc/openbmc repository recipe will be done by the integration manager. 
