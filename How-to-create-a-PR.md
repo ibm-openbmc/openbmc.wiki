@@ -22,7 +22,7 @@ To merge code into the IBM eBMC downstream code base, here are the key parts of 
    * Fork button is in upper right of browser
 
 3. Add fork to remote in repository
-   * git remote add create-pr git@github.com:<fork-name-location>/bmcweb.git
+   * git remote add create-pr git@github.com:\<fork-name-location>/bmcweb.git
 
 4. Check out or refresh 1020 branch in local repository 
    * to checkout first time: git checkout origin/1020 -b 1020 
@@ -30,12 +30,12 @@ To merge code into the IBM eBMC downstream code base, here are the key parts of 
    * git pull origin 1020 ( there are other methods to refresh search internet) 
  
 5. Make changes in local repository 
-   * git checkout 1020 -b <foo bar> 
+   * git checkout 1020 -b \<foo bar> 
    * make code changes. 
 
 6. Push changes to remote fork. Assumption: before pushing the local branch. branch has been refresh against the remote branch 
    * refresh: https://www.atlassian.com/git/tutorials/syncing/git-pull
-   * git push create-pr <foo bar>
+   * git push create-pr \<foo bar>
 
 7. In browser go to either github.com/ibm-openbmc/bmcweb or your fork location and select button to create pull request (PR) 
    follow instructions for creating a PR across forks and branches. Target the base 1020 branch (not master) with the <foo bar> branch
