@@ -9,8 +9,8 @@ To merge code into the IBM eBMC downstream code base, here are the key parts of 
 * Monitor the Jenkins CI results in the PR.  If failures are detected, make appropriate fixes to correct.
 * Assign developers that you would like to see review the code in the Pull Request
 * Feedback review comments and followup changes are documented in the PR.
-* Assuming Code Reviews complete and CI passes, IBM OpenBMC Builder will merge
-
+* Assuming Code Reviews complete and CI passes, IBM OpenBMC Builder (integration manager) will merge
+* Integration manager will do SRCREV recipe bumps for the given repository changed by the PR. 
 
 ### Detailed steps / example: 
 
