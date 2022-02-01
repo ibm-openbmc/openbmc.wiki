@@ -31,7 +31,7 @@ To merge code into the IBM eBMC downstream code base, here are the key parts of 
  
 5. Make changes in local repository 
    * git checkout 1020 -b \<foo bar> 
-   * make code changes. 
+   * make code changes. (can be a cherry-pick if available in gerrit or some other place)
 
 6. Push changes to remote fork. Assumption: before pushing the local branch. branch has been refresh against the remote branch 
    * refresh: https://www.atlassian.com/git/tutorials/syncing/git-pull
