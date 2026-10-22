@@ -14,6 +14,7 @@ Reference:
 * [Redfish Update Commands](https://github.com/openbmc/docs/blob/master/REDFISH-cheatsheet.md#firmware-update)
 
 ## BMC Command Line Method
+### P11 (and prior)
 
 1. Set the `/tmp/images/` directory to be writable. From the BMC command line, run:
 ```
@@ -39,3 +40,46 @@ busctl set-property xyz.openbmc_project.Software.BMC.Updater \
 ```
 
 5. Wait for the update to finish and reboot the BMC.
+
+### P12 
+
+1. Use `scp` to copy the tar image to the BMC `/tmp/` directory. From an external linux computer, run:
+```
+scp <tar_image_file> service@<bmc_ip>:/tmp/
+```
+
+2. Run the following to trigger a code update:
+```
+software-manager-tool --codeupdate /tmp/<tar_image_file>
+```
+
+3. Wait for the update to finish and reboot the BMC.
+
+## Useful Commands
+### Display running version
+
+```
+cat /etc/os-release
+```
+
+### Display non-running version
+
+```
+mkdir /tmp/b
+mount /dev/disk/by-partlabel/rofs-b /tmp/b
+cat /tmp/b/etc/os-release
+```
+
+### Switch to non-running image (boot from opposite partition)
+
+1. Check the current bootside:
+```
+fw_printenv bootside
+```
+
+2. Set bootside to the opposite side:
+```
+fw_setenv bootside <a/b>
+```
+
+3. Reboot
